@@ -1,0 +1,58 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradient-x {
+  0%, 100% {
+    background-size: 200% 200%;
+    background-position: left center;
+  }
+  50% {
+    background-size: 200% 200%;
+    background-position: right center;
+  }
+}
+
+@keyframes glitch-in {
+  0% { opacity: 0; transform: translateX(-10px); filter: blur(4px); }
+  100% { opacity: 1; transform: translateX(0); filter: blur(0px); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+.animate-gradient-x {
+  animation: gradient-x 3s ease infinite;
+}
+
+.animate-glitch-in {
+  animation: glitch-in 0.4s linear forwards;
+}
+
+.matrix-stagger-item {
+  opacity: 0;
+  animation: fade-in-up 0.4s ease-out forwards;
+}
+
+.matrix-stagger-item:nth-child(1) { animation-delay: 0.1s; }
+.matrix-stagger-item:nth-child(2) { animation-delay: 0.2s; }
+.matrix-stagger-item:nth-child(3) { animation-delay: 0.3s; }
+.matrix-stagger-item:nth-child(4) { animation-delay: 0.4s; }
+.matrix-stagger-item:nth-child(5) { animation-delay: 0.5s; }
